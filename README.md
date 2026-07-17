@@ -40,8 +40,3 @@ Let's collaborate on clinical AI, pipeline optimization, or computer vision fram
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-02B875?style=flat-square&logo=researchgate)](https://www.researchgate.net/profile/Shayan-Sharifi-3)
 [![Email](https://img.shields.io/badge/Email-shayan.sharifi%40phd.units.it-D14836?style=flat-square&logo=gmail)](mailto:shayan.sharifi@phd.units.it)
 
----
-
-<p align="center">
-  <i>"Optimizing neural networks by day, building clean web interfaces by night."</i>
-</p>
